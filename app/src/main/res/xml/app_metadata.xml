@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppFunctionAppMetadata
+    xmlns:appfn="http://schemas.android.com/apk/androidx.appfunctions"
+    appfn:instructions="Manages a personal task and reminder list. Supports creating new tasks with a title or details and listing existing tasks."
+    appfn:displayDescription="@string/app_functions_display_description" />

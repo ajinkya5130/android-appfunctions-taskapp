@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TaskApp</string>
+    <string name="app_functions_display_description">Create and list your personal tasks</string>
+    <string name="screen_title">Tasks</string>
+    <string name="screen_subtitle">Trigger createTask via ADB to see tasks appear here live.</string>
+    <string name="add_sample_task">Add Sample Task</string>
+    <string name="empty_tasks">No tasks yet.\nAdd one here or run the ADB command from README.</string>
+</resources>
