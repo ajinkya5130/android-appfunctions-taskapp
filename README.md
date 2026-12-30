@@ -107,3 +107,7 @@ adb shell "cmd app_function execute-app-function \
 - [Add the AppFunctions API to your app](https://developer.android.com/ai/appfunctions/add-appfunctions)
 - [AppFunctions quality guidelines](https://developer.android.com/ai/appfunctions/quality-guidelines)
 - [Jetpack AppFunctions release notes](https://developer.android.com/jetpack/androidx/releases/appfunctions)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
